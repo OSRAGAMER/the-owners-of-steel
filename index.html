@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sitio web oficial de The Owners of Steel. Estamos preparando una nueva experiencia."
+    />
+    <meta name="theme-color" content="#090909" />
+    <title>The Owners of Steel | En construcción</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="The Owners of Steel, inicio">
+        <img
+          class="brand-mark"
+          src="assets/owners-of-steel-logo.png"
+          alt=""
+          width="64"
+          height="64"
+        />
+        <span class="brand-name">THE OWNERS<br />OF STEEL</span>
+      </a>
+      <span class="edition">EST. <strong>2026</strong></span>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="live-dot" aria-hidden="true"></span>
+            NUEVA EXPERIENCIA EN PROGRESO
+          </div>
+
+          <h1>FORJANDO<br />ALGO <em>GRANDE.</em></h1>
+
+          <p class="intro">
+            Estamos construyendo el nuevo hogar digital de
+            <strong>The Owners of Steel.</strong> Fuerza, precisión y carácter
+            en cada detalle.
+          </p>
+
+          <div class="status-card" role="status" aria-live="polite">
+            <div class="status-head">
+              <span class="status-label">ESTADO DEL SITIO</span>
+              <span class="status-value">EN CONSTRUCCIÓN</span>
+            </div>
+            <div class="progress-track" aria-label="Progreso de construcción">
+              <span class="progress-bar"></span>
+            </div>
+            <div class="status-foot">
+              <span id="dynamic-message">Afinando cada detalle...</span>
+              <span id="progress-value">68%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="steel-scene" aria-hidden="true">
+          <div class="scene-number">01</div>
+          <div class="beam beam-one"></div>
+          <div class="beam beam-two"></div>
+          <div class="beam beam-three"></div>
+          <div class="spark spark-one"></div>
+          <div class="spark spark-two"></div>
+          <img
+            class="hero-logo"
+            src="assets/owners-of-steel-logo.png"
+            alt="Logo de The Owners of Steel"
+          />
+          <div class="vertical-label">BUILT TO LAST / MADE TO LEAD</div>
+        </div>
+      </section>
+
+      <div class="ticker" aria-label="Valores de la empresa">
+        <div class="ticker-track">
+          <span>RESISTENCIA</span><b>+</b>
+          <span>PRECISIÓN</span><b>+</b>
+          <span>LEGADO</span><b>+</b>
+          <span>ACERO</span><b>+</b>
+          <span>RESISTENCIA</span><b>+</b>
+          <span>PRECISIÓN</span><b>+</b>
+          <span>LEGADO</span><b>+</b>
+          <span>ACERO</span><b>+</b>
+        </div>
+      </div>
+
+      <section class="coming-soon">
+        <p>El acero no se apresura.<br />Se <em>transforma.</em></p>
+        <div class="coming-copy">
+          <span class="section-number">02 / PRÓXIMAMENTE</span>
+          <p>
+            Nuestro nuevo sitio llegará pronto. Mientras tanto, seguimos
+            trabajando para crear una presencia a la altura de nuestro nombre.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span id="year"></span> THE OWNERS OF STEEL</span>
+      <span class="footer-status">
+        <span class="live-dot" aria-hidden="true"></span>
+        SISTEMA ACTIVO
+      </span>
+    </footer>
+
+    <div class="construction-alert" id="construction-alert" role="alert">
+      <span class="alert-icon" aria-hidden="true">!</span>
+      <span>SITIO EN CONSTRUCCIÓN — VOLVEMOS PRONTO</span>
+      <button id="dismiss-alert" type="button" aria-label="Cerrar alerta">
+        ×
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
